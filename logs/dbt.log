@@ -1,0 +1,12 @@
+[0m14:41:22.105194 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A155D5D30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A17C47ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A17C47B10>]}
+
+
+============================== 14:41:22.112267 | ee0d7810-ced5-4155-9911-ab62d835efdc ==============================
+[0m14:41:22.112267 [info ] [MainThread]: Running with dbt=1.12.8
+[0m14:41:22.113192 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Pc\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init dbt_project', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m14:41:22.177381 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Pc\.dbt
+[0m14:41:22.181577 [info ] [MainThread]: A project called dbt_project already exists here.
+[0m14:41:22.182980 [debug] [MainThread]: Command `dbt init` succeeded at 14:41:22.182778 after 0.32 seconds
+[0m14:41:22.183584 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A17C1FE10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A17CD0290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A17CE8380>]}
+[0m14:41:22.184189 [debug] [MainThread]: Flushing usage events
+[0m14:41:23.895811 [debug] [MainThread]: An error was encountered while trying to flush usage events

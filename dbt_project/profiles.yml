@@ -1,0 +1,12 @@
+fleet_bi_elt:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: postgres
+      user: postgres
+      password: adminadmin
+      port: 5432
+      dbname: fleet_bi_db
+      schema: cleaned
+      threads: 4

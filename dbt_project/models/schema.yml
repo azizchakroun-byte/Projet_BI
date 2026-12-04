@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: fct_maintenance_summary
+    columns:
+      - name: total_records
+        tests:
+          - not_null
+
+  - name: mart_maintenance_risk_rates
+    columns:
+      - name: total_records
+        tests:
+          - not_null
+      - name: pct_of_fleet_records
+        tests:
+          - not_null

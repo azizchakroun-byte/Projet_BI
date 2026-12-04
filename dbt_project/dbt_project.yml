@@ -1,0 +1,25 @@
+name: 'fleet_bi_elt'
+version: '1.0.0'
+config-version: 2
+
+profile: 'fleet_bi_elt'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  fleet_bi_elt:
+    staging:
+      +schema: cleaned
+      +materialized: view
+    marts:
+      +schema: business_ready
+      +materialized: table

@@ -1,0 +1,7 @@
+version: 2
+
+sources:
+  - name: fleet_raw
+    schema: raw
+    tables:
+      - name: fleet_maintenance_raw
